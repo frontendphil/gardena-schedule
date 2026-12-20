@@ -2,7 +2,7 @@
   "name": "gardena-schedule",
   "private": true,
   "type": "module",
-  "packageManager": "pnpm@12.25.1",
+  "packageManager": "pnpm@12.30.1",
   "scripts": {
     "build": "react-router build",
     "dev": "react-router dev",
